@@ -1,1 +1,2 @@
-![]([url=https://ibb.co/gwUKHw][img]https://preview.ibb.co/cLRMVG/Screen_Shot_2017_12_12_at_16_16_11.png[/img][/url])
+
+<img src="https://image.ibb.co/jdWYcw/Screen_Shot_2017_12_12_at_16_16_11.png" alt="test-guru ER diagramm" border="0">
